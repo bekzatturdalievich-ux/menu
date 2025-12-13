@@ -1,0 +1,235 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+header {
+  background-color: #ae5433;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ccsP16_POaT7GR5N9C0AmizhMM5hwLju0g&s");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 15px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #fff;
+  margin-right: 30px;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #ffd700;
+}
+
+footer {
+  background-color: #333;
+  background-image: url("https://avatars.mds.yandex.net/i?id=5c6280bb837308e9ebeca510ad307dc6843d07d6-9245081-images-thumbs&n=13");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+.menu-page,
+.cart-page,
+.admin-page,
+.login-page {
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.menu-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  padding: 15px;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px 15px 15px 25px;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+  margin-left: 20px;
+  text-align: center;
+}
+
+.card-description {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 10px;
+  min-height: 40px;
+  margin-right: center;
+  padding-right: center;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-right: 15px;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff4500;
+  color: #fff;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #e03e00;
+  transform: scale(1.05);
+}
+
+.cart-item {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .menu-card,
+  .cart-item {
+    width: 100%;
+  }
+
+  header nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .container {
+    padding: 10px;
+  }
+}
+
+.menu-admin-item {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 8px 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.menu-admin-item button {
+  cursor: pointer;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.menu-admin-item button.edit-btn {
+  background-color: #007bff;
+  margin-right: 10px;
+}
+
+.menu-admin-item button.delete-btn {
+  background-color: #dc3545;
+}
+
+.menu-page {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+  min-height: 100vh;
+  background-image: url("https://kartinki.pics/uploads/posts/2021-04/1617307318_33-p-fon-dlya-menyu-restorana-39.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.menu-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.7);
+  z-index: 0;
+  border-radius: 12px;
+}
+
+.menu-card {
+  position: relative;
+  z-index: 1;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #ff4500;
+  margin-left: 5px;
+}
+
+.cart-item .description {
+  margin-left: 15px;
+}
